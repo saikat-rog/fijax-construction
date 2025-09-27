@@ -1,0 +1,281 @@
+[
+  {
+    "id": "anu-bhoomi-baruipur",
+    "name": "Anu Bhoomi",
+    "status": "Under Construction",
+    "startingPrice": {
+      "amount": 23.50,
+      "unit": "Lacs",
+      "currency": "₹"
+    },
+    "rera": {
+      "number": "WBRERA/P/SOU/2023/001234",
+      "website": "rera.wb.gov.in"
+    },
+    "tags": ["Under Construction"],
+    "location": {
+      "area": "Baruipur",
+      "city": "Kolkata"
+    },
+    "images": {
+      "image_1": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_2": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_3": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_4": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_5": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_6": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_7": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR"
+    },
+    "overview": {
+      "landArea": "12 acres",
+      "yearOfPossession": 2027,
+      "propertyType": "Workplace"
+    },
+    "propertyHighlights": {
+      "totalSaleableArea": "3,30,105 sq.ft.",
+      "configuration": "G + 1",
+      "noOfTowers": 1,
+      "powerBackup": "100% Power Backup",
+      "operationalHours": "24 x 7 Access",
+      "sustainability":"Stormwater Management",
+      "ecoSystem": "Retail & Hospitality nearby",
+      "connectivity": "DH Road Crossing – 2.7 km",
+      "landmark": "Metro Station – 3.3 km"
+    },
+    "propertyDetails":{
+      "description":"More than a land, it's a place called home. Anu-Bhoomi, as the name suggests, offers a piece of land on this earth, amidst nature, to create your own little world. We may be giving you a plot, but it is so much more than that. This piece of earth is a valuable gift that fulfils your deepest desire for a home. As the city hums with high-rises, Anu Bhoomi takes a leaf out of nature and gives you the chance to build a home that reflects your soul. Located in the precincts of Kolkata with all modern amenities, it will be the perfect place to create your own paradise.",
+      "why":"Anu Bhoomi is a premium plotted development located in Baruipur, South Kolkata. Spread over 12 acres, this gated community offers spacious plots for building your dream home amidst lush greenery and modern amenities. With excellent connectivity to key areas of Kolkata, Anu Bhoomi is the ideal choice for families seeking a serene and secure living environment.",
+      "documents": [
+        {
+          "name": "Welcome Brochure",
+          "downloadLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR"
+        }
+      ]
+    },
+    "videoGallery": {
+      "videoLink": "https://www.youtube.com/embed/Scxs7L0vhZ4"
+    },
+    "photoGallery": {
+      "categories": ["All", "Exterior", "Interior"],
+      "images": [
+        {
+          "title": "AERIAL VIEW DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "BASKETBALL COURT DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Interior"
+        },
+        {
+          "title": "SENIOR CITIZEN TWILIGHT",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "CLUB VIEW TWILIGHT",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Interior"
+        },
+        {
+          "title": "MAIN ENTRANCE GATE VIEW",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "POND AREA DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": "panu-bhoomi-baruipur",
+    "name": "Panu Bhoomi",
+    "status": "Under Construction",
+    "startingPrice": {
+      "amount": 23.50,
+      "unit": "Lacs",
+      "currency": "₹"
+    },
+    "rera": {
+      "number": "WBRERA/P/SOU/2023/001234",
+      "website": "rera.wb.gov.in"
+    },
+    "tags": ["Under Construction"],
+    "location": {
+      "area": "Baruipur",
+      "city": "Bangalore"
+    },
+    "images": {
+      "image_1": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_2": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_3": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_4": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_5": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_6": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_7": "https://www.srijanrealty.com/images/projects/anu-bhoomi/anu-bhoomi-5.jpg"
+    },
+    "overview": {
+      "landArea": "12 acres",
+      "yearOfPossession": 2027,
+      "propertyType": "Residential"
+    },
+    "propertyHighlights": {
+      "totalSaleableArea": "3,30,105 sq.ft.",
+      "configuration": "G + 1",
+      "noOfTowers": 1,
+      "powerBackup": "100% Power Backup",
+      "operationalHours": "24 x 7 Access",
+      "sustainability":"Stormwater Management",
+      "ecoSystem": "Retail & Hospitality nearby",
+      "connectivity": "DH Road Crossing – 2.7 km",
+      "landmark": "Metro Station – 3.3 km"
+    },
+    "propertyDetails":{
+      "description":"More than a land, it's a place called home. Anu-Bhoomi, as the name suggests, offers a piece of land on this earth, amidst nature, to create your own little world. We may be giving you a plot, but it is so much more than that. This piece of earth is a valuable gift that fulfils your deepest desire for a home. As the city hums with high-rises, Anu Bhoomi takes a leaf out of nature and gives you the chance to build a home that reflects your soul. Located in the precincts of Kolkata with all modern amenities, it will be the perfect place to create your own paradise.",
+      "why":"Anu Bhoomi is a premium plotted development located in Baruipur, South Kolkata. Spread over 12 acres, this gated community offers spacious plots for building your dream home amidst lush greenery and modern amenities. With excellent connectivity to key areas of Kolkata, Anu Bhoomi is the ideal choice for families seeking a serene and secure living environment.",
+      "documents": [
+        {
+          "name": "Welcome Brochure",
+          "downloadLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR"
+        }
+      ]
+    },
+    "videoGallery": {
+      "videoLink": "https://www.youtube.com/embed/Scxs7L0vhZ4"
+    },
+    "photoGallery": {
+      "categories": ["All", "Exterior", "Interior"],
+      "images": [
+        {
+          "title": "AERIAL VIEW DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "BASKETBALL COURT DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Interior"
+        },
+        {
+          "title": "SENIOR CITIZEN TWILIGHT",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "CLUB VIEW TWILIGHT",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Interior"
+        },
+        {
+          "title": "MAIN ENTRANCE GATE VIEW",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "POND AREA DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": "kanu-bhoomi-baruipur",
+    "name": "Kanu Bhoomi",
+    "status": "Under Construction",
+    "startingPrice": {
+      "amount": 23.50,
+      "unit": "Lacs",
+      "currency": "₹"
+    },
+    "rera": {
+      "number": "WBRERA/P/SOU/2023/001234",
+      "website": "rera.wb.gov.in"
+    },
+    "tags": ["Under Construction"],
+    "location": {
+      "area": "Baruipur",
+      "city": "Kolkata"
+    },
+    "images": {
+      "image_1": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_2": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_3": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_4": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_5": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_6": "https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+      "image_7": "https://www.srijanrealty.com/images/projects/anu-bhoomi/anu-bhoomi-5.jpg"
+    },
+    "overview": {
+      "landArea": "12 acres",
+      "yearOfPossession": 2027,
+      "propertyType": "Residential"
+    },
+    "propertyHighlights": {
+      "totalSaleableArea": "3,30,105 sq.ft.",
+      "configuration": "G + 1",
+      "noOfTowers": 1,
+      "powerBackup": "100% Power Backup",
+      "operationalHours": "24 x 7 Access",
+      "sustainability":"Stormwater Management",
+      "ecoSystem": "Retail & Hospitality nearby",
+      "connectivity": "DH Road Crossing – 2.7 km",
+      "landmark": "Metro Station – 3.3 km"
+    },
+    "propertyDetails":{
+      "description":"More than a land, it's a place called home. Anu-Bhoomi, as the name suggests, offers a piece of land on this earth, amidst nature, to create your own little world. We may be giving you a plot, but it is so much more than that. This piece of earth is a valuable gift that fulfils your deepest desire for a home. As the city hums with high-rises, Anu Bhoomi takes a leaf out of nature and gives you the chance to build a home that reflects your soul. Located in the precincts of Kolkata with all modern amenities, it will be the perfect place to create your own paradise.",
+      "why":"Anu Bhoomi is a premium plotted development located in Baruipur, South Kolkata. Spread over 12 acres, this gated community offers spacious plots for building your dream home amidst lush greenery and modern amenities. With excellent connectivity to key areas of Kolkata, Anu Bhoomi is the ideal choice for families seeking a serene and secure living environment.",
+      "documents": [
+        {
+          "name": "Welcome Brochure",
+          "downloadLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR"
+        }
+      ]
+    },
+    "videoGallery": {
+      "videoLink": "https://www.youtube.com/embed/Scxs7L0vhZ4"
+    },
+    "photoGallery": {
+      "categories": ["All", "Exterior", "Interior"],
+      "images": [
+        {
+          "title": "AERIAL VIEW DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "BASKETBALL COURT DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Interior"
+        },
+        {
+          "title": "SENIOR CITIZEN TWILIGHT",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "CLUB VIEW TWILIGHT",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Interior"
+        },
+        {
+          "title": "MAIN ENTRANCE GATE VIEW",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        },
+        {
+          "title": "POND AREA DAY",
+          "imageLink":"https://huycm6yfcm.ufs.sh/f/OOEUwjyJfj6RekPYcI3fi8k9d6soGMjazQ1Vb4FTgeOJBKWR",
+          "category": "Exterior"
+        }
+      ]
+    }
+  }
+
+]
